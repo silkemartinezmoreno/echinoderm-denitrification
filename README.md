@@ -4,7 +4,7 @@
 
 Code and data to reproduce the results of:
 
-> Martínez-Moreno S, Tirado-Serrano A, Ferrera I, Reche I. *Beyond the host: denitrification genes in echinoderm biofilm and subcuticular microbiomes.* Manuscript submitted
+> Martínez-Moreno S, Tirado-Serrano A, Ferrera I, Reche I. *Beyond the host: denitrification genes in echinoderm biofilm and subcuticular microbiomes.* Manuscript submitted.
 
 The study combines 16S rRNA gene-based functional inference (PICRUSt2) with droplet digital PCR (ddPCR) quantification of the denitrification genes *nirS* and *nosZ* in the epicuticular biofilm and subcuticular microbiomes of echinoderms.
 
@@ -100,7 +100,7 @@ The exact package versions of the last run are saved by `run_all.R` in `results/
 
 If you use this code or data, please cite the article above and this repository:
 
-> Martínez-Moreno S. (2026). Code and data for "Beyond the host: denitrification genes in echinoderm biofilm and subcuticular microbiomes" (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24177652
+> Martínez-Moreno S. (2026). Code and data for "Beyond the host: denitrification genes in echinoderm biofilm and subcuticular microbiomes" (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25084285
 
 ## License
 
